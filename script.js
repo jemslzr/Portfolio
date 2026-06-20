@@ -60,6 +60,34 @@ const observer = new IntersectionObserver((entries) => {
 
 fadeEls.forEach(el => observer.observe(el));
 
+// ─── CERTIFICATE IMAGE POPUP ───────────────────────────────
+const certModal      = document.getElementById('certModal');
+const certModalImg   = document.getElementById('certModalImg');
+const certModalTitle = document.getElementById('certModalTitle');
+const certModalClose = document.getElementById('certModalClose');
+
+document.querySelectorAll('.cert-title').forEach(title => {
+  title.addEventListener('click', () => {
+    const imgUrl = title.dataset.certImg;
+    const certTitle = title.dataset.certTitle || title.textContent;
+    certModalImg.src = imgUrl;
+    certModalImg.alt = certTitle;
+    certModalTitle.textContent = certTitle;
+    certModal.classList.add('show');
+  });
+});
+
+function closeCertModal() {
+  certModal.classList.remove('show');
+}
+certModalClose.addEventListener('click', closeCertModal);
+certModal.addEventListener('click', (e) => {
+  if (e.target === certModal) closeCertModal();
+});
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeCertModal();
+});
+
 // ─── CONTACT FORM VALIDATION & SUBMIT ─────────────────────
 const form       = document.getElementById('contactForm');
 const successMsg = document.getElementById('formSuccess');
