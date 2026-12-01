@@ -1,0 +1,1376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Clarisse Jem Salazar — BS Computer Science student, StellarPH 100 Awardee, Microsoft Student Ambassador, Cloud Engineer, and Cybersecurity Lead." />
+  <title>Clarisse Jem Salazar — Portfolio</title>
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('jem-portfolio-theme') === 'dark') {
+          document.documentElement.classList.add('dark-mode');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+<a href="#home" class="skip-link">Skip to main content</a>
+
+<!-- ════════════════════════ ARCHITECTURAL NAV ════════════════════════ -->
+<div class="nav-shell" id="navShell">
+  <nav id="mainNav" aria-label="Primary navigation">
+    <a href="#home" class="nav-logo">
+      <span class="nav-logo-mark" aria-hidden="true">J</span>
+      Jem
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#blogs">Blogs</a></li>
+      <li><a href="#volunteering">Volunteering</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <button
+        type="button"
+        class="theme-btn"
+        id="modeToggle"
+        title="Switch to dark mode"
+        aria-label="Toggle dark mode"
+        aria-pressed="false"
+      >
+        <span id="modeIcon" aria-hidden="true"></span>
+      </button>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</div>
+
+<main>
+<!-- ════════════════════════ HOME ════════════════════════ -->
+<section id="home">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="hero-dateline" id="heroGreeting">Good Evening — Welcome to My Portfolio</p>
+
+        <h1 class="hero-name">
+          Hello, I'm<br />
+          <em>Clarisse Jem Salazar</em>
+        </h1>
+
+        <p class="hero-tagline">
+          Computer Science Student · StellarPH 100 Awardee · Tech Student-Leader &amp; Events Photographer
+        </p>
+
+        <p class="hero-bio">
+          Cybersecurity- and AI-focused developer with hands-on experience in cloud engineering,
+          automation workflows, and full-stack web applications.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary">
+            View My Work
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="#contact" class="btn-outline">Get in Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <div class="stat-num">4th</div>
+            <div class="stat-label">Year BS CS</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">Top 100</div>
+            <div class="stat-label">StellarPH Awardee</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-photo-frame">
+          <div class="hero-photo-inner">
+            <img
+              src="pics/pycon.jpg"
+              alt="Clarisse Jem Salazar speaking at PythonAsia 2026"
+              class="hero-photo"
+            />
+            <div class="hero-photo-caption">
+              <div>
+                <strong>Clarisse Jem Salazar</strong>
+                <span>Cloud · Cybersecurity · AI</span>
+              </div>
+              <span class="hero-photo-badge">PUP Manila</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ ABOUT ════════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">01 / Who I Am</p>
+      <h2 class="section-title">About <em>Me</em></h2>
+    </div>
+
+    <div class="about-spotlight-banner fade-up">
+      <p class="about-lead-copy">
+        Cybersecurity-focused student leader with hands-on experience in
+        <strong>cloud engineering</strong>, <strong>data privacy &amp; security consulting</strong>,
+        <strong>automation</strong>, and <strong>software development</strong>. Recognized by StellarPH as
+        one of the <strong>100 Brightest Minds Under 30</strong> in the Philippines and contributes
+        to the tech community as a <strong>Microsoft Student Ambassador</strong>.
+      </p>
+    </div>
+
+    <div class="about-layout">
+      <div class="about-side-stack">
+        <div class="glass-panel fade-up">
+          <div class="about-photo-wrap">
+            <img
+              src="pics/talk.JPG"
+              alt="Clarisse Jem Salazar delivering a tech talk on blockchain security"
+              class="about-photo"
+              loading="lazy"
+            />
+          </div>
+          <p class="about-photo-note">Speaking on blockchain security &amp; threat resilience</p>
+        </div>
+
+        <div class="glass-panel fade-up">
+          <h3 class="editorial-subhead">Hobbies &amp; Interests</h3>
+          <ul class="chip-list">
+            <li class="chip">Events &amp; Portrait Photography</li>
+            <li class="chip">Music — Band Member (Drummer)</li>
+            <li class="chip">Cybersecurity CTF Competitions</li>
+            <li class="chip">Automation &amp; AI</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-main-stack">
+        <div class="glass-panel fade-up">
+          <h3 class="editorial-subhead">Global Roles &amp; Affiliations</h3>
+          <div class="role-rows">
+            <div class="role-item">
+              <div class="role-badge">
+                <img src="roles/beta.png" alt="Microsoft Student Ambassador Associate badge" loading="lazy" />
+              </div>
+              <div class="role-body">
+                <h4>Microsoft Student Ambassador</h4>
+                <p>Beta/Associate Milestone — represents Microsoft within the campus tech community, leading sessions on Azure and the wider Microsoft ecosystem.</p>
+              </div>
+            </div>
+            <div class="role-item">
+              <div class="role-badge">
+                <img src="roles/sdc.png" alt="UiPath Student Developer Champion badge" loading="lazy" />
+              </div>
+              <div class="role-body">
+                <h4>UiPath Student Developer Champion</h4>
+                <p>RPA &amp; AI/Agentic Workflow — builds and showcases automation solutions using UiPath's RPA and agentic AI tooling.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-panel fade-up">
+          <h3 class="editorial-subhead">Education</h3>
+          <div class="edu-list">
+            <div class="edu-item">
+              <div>
+                <strong>BS Computer Science (4th Year)</strong>
+                <span>Polytechnic University of the Philippines</span>
+              </div>
+              <span class="edu-year">2022 – Present</span>
+            </div>
+            <div class="edu-item">
+              <div>
+                <strong>Senior High School — STEM Strand</strong>
+                <span>San Pablo City Science Integrated High School</span>
+              </div>
+              <span class="edu-year">2020 – 2022</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ SKILLS ════════════════════════ -->
+<section id="skills">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">02 / Capabilities</p>
+      <h2 class="section-title">Soft Skills, Tools &amp; <em>Languages</em></h2>
+    </div>
+
+    <div class="skills-summary-bar fade-up">
+      <p>
+        <strong>Core Stack Coverage:</strong> Security telemetry &amp; frameworks (Wazuh, Burpsuite, Wireshark),
+        multi-cloud engineering (Azure, AWS), full-stack development, analytics, and team delivery.
+      </p>
+      <span class="skills-count-pill">27 Capabilities · 4 Domains</span>
+    </div>
+
+    <div class="skills-spec-grid">
+      <article class="skill-cluster fade-up">
+        <div class="cluster-head">
+          <div class="cluster-title-group">
+            <div class="cluster-icon-box" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Cybersecurity &amp; Telemetry</h3>
+          </div>
+          <span class="cluster-num">01</span>
+        </div>
+        <p class="cluster-sub">Threat analysis, SIEM &amp; packet inspection</p>
+        <ul class="stack-list">
+          <li>Cybersecurity Concepts</li>
+          <li>Wazuh (SIEM)</li>
+          <li>Burpsuite</li>
+          <li>Wireshark</li>
+          <li>Linux</li>
+          <li>Quality Assurance</li>
+        </ul>
+      </article>
+
+      <article class="skill-cluster fade-up">
+        <div class="cluster-head">
+          <div class="cluster-title-group">
+            <div class="cluster-icon-box" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+            </div>
+            <h3>Cloud, Infra &amp; Automation</h3>
+          </div>
+          <span class="cluster-num">02</span>
+        </div>
+        <p class="cluster-sub">Multi-cloud deployments &amp; agentic workflows</p>
+        <ul class="stack-list">
+          <li>Azure</li>
+          <li>AWS</li>
+          <li>n8n Automation</li>
+          <li>UiPath (RPA &amp; Agentic AI)</li>
+        </ul>
+      </article>
+
+      <article class="skill-cluster fade-up">
+        <div class="cluster-head">
+          <div class="cluster-title-group">
+            <div class="cluster-icon-box" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Engineering &amp; Web Stack</h3>
+          </div>
+          <span class="cluster-num">03</span>
+        </div>
+        <p class="cluster-sub">Full-stack apps, systems &amp; databases</p>
+        <ul class="stack-list">
+          <li>React</li>
+          <li>Python</li>
+          <li>Java</li>
+          <li>C</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>TypeScript</li>
+          <li>Tailwind</li>
+          <li>SQL</li>
+        </ul>
+      </article>
+
+      <article class="skill-cluster fade-up">
+        <div class="cluster-head">
+          <div class="cluster-title-group">
+            <div class="cluster-icon-box" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <h3>Analytics, Delivery &amp; Soft Skills</h3>
+          </div>
+          <span class="cluster-num">04</span>
+        </div>
+        <p class="cluster-sub">Leadership, collaboration &amp; creative tools</p>
+        <ul class="stack-list">
+          <li>Power BI</li>
+          <li>Microsoft Office</li>
+          <li>Agile</li>
+          <li>Trello</li>
+          <li>Figma UI/UX</li>
+          <li>Leadership &amp; Community Building</li>
+          <li>Event &amp; Portrait Photography</li>
+          <li>Filipino &amp; English</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ PROJECTS SLIDESHOW ════════════════════════ -->
+<section id="projects">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">03 / Selected Works</p>
+      <h2 class="section-title">Projects <em>Slideshow</em></h2>
+    </div>
+
+    <div
+      class="slideshow-shell fade-up"
+      id="projectsSlideshow"
+      tabindex="0"
+      aria-roledescription="carousel"
+      aria-label="Featured projects slideshow"
+    >
+      <div class="slideshow-topbar">
+        <span class="slide-counter" id="slideCounter" aria-live="polite">01 / 05 — AgriStream</span>
+        <div class="slideshow-controls">
+          <button type="button" class="slide-ctrl-btn" id="slidePlayBtn" aria-label="Pause slideshow">
+            Pause
+          </button>
+          <button type="button" class="slide-ctrl-btn" id="slidePrevBtn" aria-label="Previous project">
+            ← Prev
+          </button>
+          <button type="button" class="slide-ctrl-btn" id="slideNextBtn" aria-label="Next project">
+            Next →
+          </button>
+        </div>
+      </div>
+
+      <div class="slideshow-viewport">
+        <div class="slideshow-track" id="slideshowTrack">
+
+          <!-- Slide 1: AGRISTREAM -->
+          <article class="project-slide" data-slide-title="AgriStream">
+            <div class="project-img-wrap">
+              <img src="projects/agristream.png" alt="AgriStream disaster relief platform screenshot" loading="lazy" />
+              <div class="project-overlay">
+                <button type="button" class="project-preview-btn" data-preview-img="projects/agristream.png" data-preview-title="AgriStream — Disaster Relief on Stellar">
+                  Preview Screenshot
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Blockchain · FinTech</p>
+              <h3 class="project-title">AgriStream</h3>
+              <p class="project-caption">
+                Immediate disaster relief disbursement for Filipino farmers, built on Stellar
+                Soroban blockchain — enabling transparent, fast, and verifiable aid distribution
+                for agricultural communities.
+              </p>
+              <div class="tech-pills">
+                <span>Stellar Soroban</span>
+                <span>TypeScript</span>
+                <span>Vercel</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jemslzr/AgriStream" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  View on GitHub →
+                </a>
+                <a href="https://agri-stream.vercel.app" target="_blank" rel="noopener noreferrer" class="project-live-link">
+                  Live Demo ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 2: LUMINA -->
+          <article class="project-slide" data-slide-title="LUMINA Agency" aria-hidden="true">
+            <div class="project-img-wrap">
+              <img src="projects/lumina.png" alt="LUMINA Agency website and n8n automation screenshot" loading="lazy" />
+              <div class="project-overlay">
+                <button type="button" class="project-preview-btn" data-preview-img="projects/lumina.png" data-preview-title="LUMINA Agency — AI-Responsive Web & Automation">
+                  Preview Screenshot
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Cloud · AI Automation</p>
+              <h3 class="project-title">LUMINA Agency</h3>
+              <p class="project-caption">
+                AI-responsive agency website built with Next.js 14, TypeScript, Tailwind CSS,
+                AWS Amplify, n8n automation, Cohere AI, and AWS SES for intelligent
+                client communication workflows.
+              </p>
+              <div class="tech-pills">
+                <span>Next.js 14</span>
+                <span>TypeScript</span>
+                <span>AWS Amplify</span>
+                <span>n8n &amp; Cohere AI</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jemslzr/Lumina-Agency" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  View on GitHub →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 3: STUDENT TASK MASTER -->
+          <article class="project-slide" data-slide-title="Student Task Master" aria-hidden="true">
+            <div class="project-img-wrap">
+              <img src="projects/stm.png" alt="Student Task Master gamified productivity app screenshot" loading="lazy" />
+              <div class="project-overlay">
+                <button type="button" class="project-preview-btn" data-preview-img="projects/stm.png" data-preview-title="Student Task Master — Gamified Productivity">
+                  Preview Screenshot
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Gamified Productivity · Web App</p>
+              <h3 class="project-title">Student Task Master</h3>
+              <p class="project-caption">
+                A gamified productivity application for students — track assignments, manage
+                deadlines, and stay motivated through RPG-style leveling mechanics and
+                smart priority suggestions.
+              </p>
+              <div class="tech-pills">
+                <span>Web App</span>
+                <span>RPG Mechanics</span>
+                <span>Heuristics</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jemslzr/student-task-master" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  View on GitHub →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 4: DELIVERITHM -->
+          <article class="project-slide" data-slide-title="DELIVERITHM Logistics" aria-hidden="true">
+            <div class="project-img-wrap">
+              <img src="projects/deliverithm.png" alt="DELIVERITHM Logistics web interface screenshot" loading="lazy" />
+              <div class="project-overlay">
+                <button type="button" class="project-preview-btn" data-preview-img="projects/deliverithm.png" data-preview-title="DELIVERITHM Logistics — Routing & Scheduling">
+                  Preview Screenshot
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Design &amp; Analysis of Algorithms</p>
+              <h3 class="project-title">DELIVERITHM Logistics</h3>
+              <p class="project-caption">
+                A logistics routing system applying algorithm design principles — shortest path,
+                scheduling, and optimization — built as the final project for Design and Analysis
+                of Algorithms.
+              </p>
+              <div class="tech-pills">
+                <span>Algorithms</span>
+                <span>Shortest Path</span>
+                <span>Frontend UI</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jemslzr/delivery-system-frontend" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  View on GitHub →
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Slide 5: EASYFLY -->
+          <article class="project-slide" data-slide-title="EASYFLY Air Ticket Booking System" aria-hidden="true">
+            <div class="project-img-wrap">
+              <img src="projects/easyfly.png" alt="EASYFLY Air Ticket Booking System screenshot" loading="lazy" />
+              <div class="project-overlay">
+                <button type="button" class="project-preview-btn" data-preview-img="projects/easyfly.png" data-preview-title="EASYFLY Air Ticket Booking System">
+                  Preview Screenshot
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-tag">Information Management · Final Project</p>
+              <h3 class="project-title">EASYFLY Air Ticket Booking System</h3>
+              <p class="project-caption">
+                A full-featured airline ticket booking system developed as the final project
+                for Information Management. Handles flight search, seat selection, booking
+                management, and passenger records.
+              </p>
+              <div class="tech-pills">
+                <span>Information Mgmt</span>
+                <span>Booking Flow</span>
+                <span>Database</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/jemslzr/EasyFly" target="_blank" rel="noopener noreferrer" class="project-link-arrow">
+                  View on GitHub →
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="slideshow-thumbs" role="tablist" aria-label="Choose a project slide">
+        <button type="button" role="tab" aria-selected="true" class="slide-thumb-btn active" data-slide-index="0">
+          <span class="slide-thumb-idx">01</span>
+          <span class="slide-thumb-name">AgriStream</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="slide-thumb-btn" data-slide-index="1">
+          <span class="slide-thumb-idx">02</span>
+          <span class="slide-thumb-name">LUMINA Agency</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="slide-thumb-btn" data-slide-index="2">
+          <span class="slide-thumb-idx">03</span>
+          <span class="slide-thumb-name">Student Task Master</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="slide-thumb-btn" data-slide-index="3">
+          <span class="slide-thumb-idx">04</span>
+          <span class="slide-thumb-name">DELIVERITHM Logistics</span>
+        </button>
+        <button type="button" role="tab" aria-selected="false" class="slide-thumb-btn" data-slide-index="4">
+          <span class="slide-thumb-idx">05</span>
+          <span class="slide-thumb-name">EASYFLY Booking</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Live GitHub API Feed -->
+    <div class="github-feed-section fade-up">
+      <div class="github-feed-header">
+        <div>
+          <p class="section-eyebrow">Live GitHub API</p>
+          <h3 class="github-feed-title">Latest Repositories from <a href="https://github.com/jemslzr" target="_blank" rel="noopener noreferrer">@jemslzr</a></h3>
+        </div>
+        <button type="button" class="refresh-btn" id="refreshReposBtn" aria-label="Refresh GitHub repositories">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
+          Refresh Feed
+        </button>
+      </div>
+      <div id="githubReposStatus" class="github-status" aria-live="polite"></div>
+      <div id="githubReposGrid" class="github-repos-grid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ EXPERIENCE & LEADERSHIP ════════════════════════ -->
+<section id="experience">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-header-row">
+        <div>
+          <p class="section-eyebrow">04 / Experience &amp; Leadership</p>
+          <h2 class="section-title">Work &amp; <em>Leadership</em></h2>
+        </div>
+
+        <div class="exp-tabs" role="group" aria-label="Filter timeline columns">
+          <button type="button" class="exp-tab-btn active" data-exp-view="both" aria-pressed="true">All (12)</button>
+          <button type="button" class="exp-tab-btn" data-exp-view="work" aria-pressed="false">Work (5)</button>
+          <button type="button" class="exp-tab-btn" data-exp-view="leadership" aria-pressed="false">Leadership (7)</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-cols" id="expCols">
+      <!-- Work Experience -->
+      <div class="exp-group-card" id="workCard">
+        <h3 class="exp-group-title">
+          <span>Work Experience</span>
+          <span class="exp-count-badge">5 Roles</span>
+        </h3>
+        <div class="timeline">
+
+          <div class="tl-item" style="--stagger: 0">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">January 2026 – Present</span>
+                <span class="tl-location">Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Cloud Engineer</h4>
+              <div class="tl-org-row"><p class="tl-org">Arterion Philippines</p><a href="https://www.arterionph.com/" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Provisioned and secured Microsoft Azure infrastructure (VMs, VNet, NSG) for scalable multi-environment deployments.</li>
+                <li>Configured Docker and Nginx reverse proxy for Dev, Testing, and Staging environments with PERN stack containerization.</li>
+                <li>Resolved reverse proxy and networking issues; authored technical documentation for reproducible team setups.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 1">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">July 2026 – September 2026</span>
+                <span class="tl-location">Quezon City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Technology Consulting Intern - Cybersecurity and Data Privacy</h4>
+              <div class="tl-org-row"><p class="tl-org">R.G. Manabat &amp; Co. (KPMG in the Philippines)</p><a href="https://kpmg.com/ph/en/home.html" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Conducted Privacy Impact Assessments (PIA), Technical, Physical, and Organizational Security Assessments, analyzing risks, evidence, vulnerabilities, and controls aligned with NIST, ISO/IEC, CIS Controls, and NPC.</li>
+                <li>Contributed to the development of an internal Data Privacy application, implementing modular routing, database queries, UI/UX improvements, system development plans, programming, and bug fixes.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 2">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">January 2026 – March 2026</span>
+                <span class="tl-location">Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Lead Java Developer Intern</h4>
+              <div class="tl-org-row"><p class="tl-org">Incub8 Space</p><a href="https://incub8space.com/" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Led backend enhancements for the Virtual Office Registration System, implementing secure server-side error handling and user feedback for invalid login attempts.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 3">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">September 2025 – March 2026</span>
+                <span class="tl-location">Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Front-End Lead Intern</h4>
+              <div class="tl-org-row"><p class="tl-org">Start Up Podcast PH</p><a href="https://web.facebook.com/StartUpPodcastPH" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Led UI/UX and development of a startup social-media database using Figma, React, Vite, TypeScript, and Tailwind CSS — covering Startups, Communities, Jobs, and Marketplace modules.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 4">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">April 2025 – May 2025</span>
+                <span class="tl-location">Metro Manila</span>
+              </div>
+              <h4 class="tl-role">IT Associate Intern</h4>
+              <div class="tl-org-row"><p class="tl-org">Oikos Technologies</p><a href="https://web.facebook.com/OikosTechnologies/" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Designed an ECCD Checklist with Google Forms and automated Google Sheets formulas across 7 developmental domains.</li>
+                <li>Created test script cases and user manual for alpha testing.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Leadership -->
+      <div class="exp-group-card" id="leadershipCard">
+        <h3 class="exp-group-title">
+          <span>Leadership Experience</span>
+          <span class="exp-count-badge">7 Roles</span>
+        </h3>
+        <div class="timeline">
+
+          <div class="tl-item" style="--stagger: 0">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">July 2026 – Present</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Vice President for Strategic Affairs</h4>
+              <div class="tl-org-row"><p class="tl-org">CyberPH</p><a href="https://www.facebook.com/cyberph.org" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Event Head of Packet Capture: Beneath the Network for Cybersecurity Month in collaboration with Macquarie University Australia, AWS, and Huawei Cloud.</li>
+                <li>Organized the first-ever Network x Security Capture the Flag (CTF) challenge in the country.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 1">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">April 2026 – Present</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Deputy Country Lead</h4>
+              <div class="tl-org-row"><p class="tl-org">Microsoft Student Community Philippines</p><a href="https://web.facebook.com/PUPMSC" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Internationally-recognized Microsoft Student Ambassador and co-founded the Philippine network of university-affiliated Microsoft Clubs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 2">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">January 2026 – Present</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Community Lead and Founder</h4>
+              <div class="tl-org-row"><p class="tl-org">WorkFlow PH</p><a href="https://web.facebook.com/WorkFlowPH" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Founded and leads WorkFlow PH, a volunteer-driven AI and automation community focused on building practical automation skills operating under AWS Student User Group Philippines.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 3">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">October 2025 – August 2026</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Cybersecurity Lead</h4>
+              <div class="tl-org-row"><p class="tl-org">Google Developer Groups on Campus – PUP</p><a href="https://gdgpup.org/" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Delivers security services and infrastructure; leads penetration testing and trains members in digital security.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 4">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">October 2025 – August 2026</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Cybersecurity Lead</h4>
+              <div class="tl-org-row"><p class="tl-org">PUP Microsoft Student Community</p><a href="https://web.facebook.com/PUPMSC" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Delivered talks on Azure Security Ecosystem at university and internationally; previously Mid-level Data Scientist in Machine Learning in 2024.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 5">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">November 2025 – Present</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Cybersecurity SME</h4>
+              <div class="tl-org-row"><p class="tl-org">Cisco NetConnect PUP</p><a href="https://web.facebook.com/cisconetconnectpup" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Technical talks and hands-on demos during study sessions; organized skill-building initiatives for cybersecurity-focused community.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="tl-item" style="--stagger: 6">
+            <div class="tl-dot"></div>
+            <div class="tl-content">
+              <div class="tl-meta-row">
+                <span class="tl-date">April 2025 – Present</span>
+                <span class="tl-location">Manila City, Metro Manila</span>
+              </div>
+              <h4 class="tl-role">Associate Relations Director</h4>
+              <div class="tl-org-row"><p class="tl-org">AWS User Group e:Novators Philippines</p><a href="https://web.facebook.com/awsugenovatorsph/" target="_blank" rel="noopener noreferrer" class="check-company-btn">Check Org ↗</a></div>
+              <ul class="tl-list">
+                <li>Drafted MOAs with prospective partners; secured strategic partnership with NexHire for Philippine Tech Career Fest 2025.</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ CERTIFICATIONS (MASTER-DETAIL LEDGER) ════════════════════════ -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">05 / Credentials</p>
+      <h2 class="section-title">Certifications &amp; <em>Training</em></h2>
+    </div>
+
+    <div class="cert-archive fade-up">
+      <div class="cert-ledger" role="listbox" aria-label="Certifications list">
+
+        <div class="cert-row active">
+          <button type="button" role="option" aria-selected="true" class="cert-row-btn" data-cert-img="certs/m365.png" data-cert-issuer="Microsoft" data-cert-title="Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate">
+            <span class="cert-row-num">01</span>
+            <div>
+              <p class="cert-row-issuer">Microsoft</p>
+              <h3 class="cert-row-title">Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate</h3>
+              <p class="cert-row-desc">Passed the exam qualifications in securing and governing Microsoft 365 tenants, Microsoft 365 Copilot, Microsoft Entra ID, Defender XDR capabilities, and Microsoft Graph PowerShell.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/ctia.jpg" data-cert-issuer="TESDA" data-cert-title="TESDA Cyber Threat Intelligence Analysis Level III">
+            <span class="cert-row-num">02</span>
+            <div>
+              <p class="cert-row-issuer">TESDA</p>
+              <h3 class="cert-row-title">TESDA Cyber Threat Intelligence Analysis Level III</h3>
+              <p class="cert-row-desc">Applied CTI methodologies to collect, analyze, and report cybersecurity threats using industry-standard tools in simulated SOC environments.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/proofpoint.png" data-cert-issuer="Proofpoint" data-cert-title="Proofpoint Certified AI Data Security Specialist">
+            <span class="cert-row-num">03</span>
+            <div>
+              <p class="cert-row-issuer">Proofpoint</p>
+              <h3 class="cert-row-title">Proofpoint Certified AI Data Security Specialist</h3>
+              <p class="cert-row-desc">GenAI security risks, compliance frameworks, and secure AI adoption strategies for enterprise environments.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/java.png" data-cert-issuer="TESDA" data-cert-title="TESDA Java Programming NC III Training">
+            <span class="cert-row-num">04</span>
+            <div>
+              <p class="cert-row-issuer">TESDA</p>
+              <h3 class="cert-row-title">TESDA Java Programming NC III</h3>
+              <p class="cert-row-desc">Capstone in Java MVC architecture, JDBC, MySQL, and phpMyAdmin — structured programming and backend development.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/bi.png" data-cert-issuer="Google" data-cert-title="Google Business Intelligence Professional Certificate">
+            <span class="cert-row-num">05</span>
+            <div>
+              <p class="cert-row-issuer">Google</p>
+              <h3 class="cert-row-title">Google Business Intelligence Professional Certificate</h3>
+              <p class="cert-row-desc">Data pipelines, dashboard development, and reporting workflows for data-driven operational monitoring.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/it.png" data-cert-issuer="Google" data-cert-title="Google IT Support Professional Certificate">
+            <span class="cert-row-num">06</span>
+            <div>
+              <p class="cert-row-issuer">Google</p>
+              <h3 class="cert-row-title">Google IT Support Professional Certificate</h3>
+              <p class="cert-row-desc">Linux and Windows administration, system troubleshooting, networking, security fundamentals, and technical support.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/bpi.png" data-cert-issuer="BPI Bayan Academy" data-cert-title="BPI Bayan Academy Data Analytics 101">
+            <span class="cert-row-num">07</span>
+            <div>
+              <p class="cert-row-issuer">BPI Bayan Academy</p>
+              <h3 class="cert-row-title">BPI Bayan Academy Data Analytics 101</h3>
+              <p class="cert-row-desc">Excel and Power BI projects using Pivot Tables, Power Query, Power Pivot, and DAX for reporting and decision-making.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="cert-row">
+          <button type="button" role="option" aria-selected="false" class="cert-row-btn" data-cert-img="certs/scrape.png" data-cert-issuer="Virtuals Protocol" data-cert-title="Virtuals Protocol Data Scraping Bootcamp">
+            <span class="cert-row-num">08</span>
+            <div>
+              <p class="cert-row-issuer">Virtuals Protocol</p>
+              <h3 class="cert-row-title">Virtuals Protocol Data Scraping Bootcamp</h3>
+              <p class="cert-row-desc">Web scraping with BeautifulSoup, Selenium, and HuggingFace — pagination, restriction bypass, ASR with speaker diarization, OSINT.</p>
+            </div>
+            <span class="cert-row-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+      </div>
+
+      <aside class="cert-stage" aria-live="polite">
+        <div class="cert-stage-frame">
+          <img id="certStageImg" src="certs/m365.png" alt="Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate" />
+        </div>
+        <div class="cert-stage-meta">
+          <div>
+            <p class="cert-stage-issuer" id="certStageIssuer">Microsoft</p>
+            <h3 class="cert-stage-title" id="certStageTitle">Microsoft 365 Certified: Microsoft 365 and AI Services Administrator Associate</h3>
+          </div>
+          <button type="button" class="cert-zoom-btn" id="certStageZoom">Expand ↗</button>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ BLOGS (INTERACTIVE HOVER SPOTLIGHT) ════════════════════════ -->
+<section id="blogs">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">06 / Writing &amp; Features</p>
+      <h2 class="section-title">Published <em>Blogs</em></h2>
+    </div>
+
+    <div class="blogs-archive fade-up">
+      <aside class="blog-stage" aria-live="polite">
+        <div>
+          <div class="blog-lead-kicker">
+            <span class="blog-stage-num" id="blogStageNum">01 / 06</span>
+            <span id="blogStagePub">Tutorials Dojo</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span id="blogStageTopic">Cloud &amp; Technopreneurship</span>
+          </div>
+          <h3 class="blog-lead-title" id="blogStageTitle">Shaping the Future of Student Technopreneurs in the Philippines through AWS Cloud Club PUP e:Novators</h3>
+          <p class="blog-lead-excerpt" id="blogStageExcerpt">Exploring how campus cloud communities empower Filipino student builders to bridge technical skills with startup execution.</p>
+        </div>
+        <div class="blog-stage-footer">
+          <span class="blog-domain" id="blogStageDomain">tutorialsdojo.com</span>
+          <a href="https://tutorialsdojo.com/shaping-the-future-of-student-technopreneurs-in-the-philippines-through-aws-cloud-club-pup-enovators/" target="_blank" rel="noopener noreferrer" class="blog-read-link" id="blogStageLink">Read Article ↗</a>
+        </div>
+      </aside>
+
+      <div class="blog-ledger">
+        <article class="blog-row active">
+          <a
+            href="https://tutorialsdojo.com/shaping-the-future-of-student-technopreneurs-in-the-philippines-through-aws-cloud-club-pup-enovators/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="01 / 06"
+            data-blog-pub="Tutorials Dojo"
+            data-blog-topic="Cloud & Technopreneurship"
+            data-blog-domain="tutorialsdojo.com"
+            data-blog-title="Shaping the Future of Student Technopreneurs in the Philippines through AWS Cloud Club PUP e:Novators"
+            data-blog-excerpt="Exploring how campus cloud communities empower Filipino student builders to bridge technical skills with startup execution."
+          >
+            <span class="blog-row-num">01</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>Tutorials Dojo</strong><span>· Cloud &amp; Technopreneurship</span></div>
+              <h3 class="blog-dispatch-title">Shaping the Future of Student Technopreneurs in the Philippines through AWS Cloud Club PUP e:Novators</h3>
+              <p class="blog-dispatch-excerpt">Exploring how campus cloud communities empower Filipino student builders to bridge technical skills with startup execution.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="blog-row">
+          <a
+            href="https://tutorialsdojo.com/building-the-next-chapter-of-microsoft-student-community-in-the-philippines/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="02 / 06"
+            data-blog-pub="Tutorials Dojo"
+            data-blog-topic="Community Leadership"
+            data-blog-domain="tutorialsdojo.com"
+            data-blog-title="Building the Next Chapter of Microsoft Student Community in the Philippines"
+            data-blog-excerpt="Scaling a national network of university-affiliated Microsoft Student Clubs across the Philippines."
+          >
+            <span class="blog-row-num">02</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>Tutorials Dojo</strong><span>· Community Leadership</span></div>
+              <h3 class="blog-dispatch-title">Building the Next Chapter of Microsoft Student Community in the Philippines</h3>
+              <p class="blog-dispatch-excerpt">Scaling a national network of university-affiliated Microsoft Student Clubs across the Philippines.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="blog-row">
+          <a
+            href="https://builder.aws.com/content/3LupiiaKlfIxCfxNajsQYsp18Ub/beyond-the-philippines-first-international-networking-and-cybersecurity-ctf-with-aws-and-macquarie-university-australia"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="03 / 06"
+            data-blog-pub="AWS Builder Center"
+            data-blog-topic="Networking & CTF"
+            data-blog-domain="builder.aws.com"
+            data-blog-title="Beyond the Philippines’ First International Networking & Cybersecurity CTF with AWS and Macquarie University Australia"
+            data-blog-excerpt="Behind the scenes of organizing Packet Capture: Beneath the Network — an international Network x Security CTF."
+          >
+            <span class="blog-row-num">03</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>AWS Builder Center</strong><span>· Networking &amp; CTF</span></div>
+              <h3 class="blog-dispatch-title">Beyond the Philippines’ First International Networking &amp; Cybersecurity CTF with AWS and Macquarie University Australia</h3>
+              <p class="blog-dispatch-excerpt">Behind the scenes of organizing Packet Capture: Beneath the Network — an international Network x Security CTF.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="blog-row">
+          <a
+            href="https://builder.aws.com/content/3MDbPrJFBB43cB10qqMaFbx2xgY/from-aws-ai-to-agentic-automation-bridging-aws-and-uipath-through-build-nights-philippines"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="04 / 06"
+            data-blog-pub="AWS Builder Center"
+            data-blog-topic="AI & Agentic Automation"
+            data-blog-domain="builder.aws.com"
+            data-blog-title="From AWS AI to Agentic Automation: Bridging AWS and UiPath Through Build Nights Philippines"
+            data-blog-excerpt="Connecting cloud AI services with practical RPA and agentic automation workflows during hands-on Build Nights."
+          >
+            <span class="blog-row-num">04</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>AWS Builder Center</strong><span>· AI &amp; Agentic Automation</span></div>
+              <h3 class="blog-dispatch-title">From AWS AI to Agentic Automation: Bridging AWS and UiPath Through Build Nights Philippines</h3>
+              <p class="blog-dispatch-excerpt">Connecting cloud AI services with practical RPA and agentic automation workflows during hands-on Build Nights.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="blog-row">
+          <a
+            href="https://builder.aws.com/content/3MY7HGrL4qKAO0WsO0oJHck2NDy/the-visual-storyteller-capturing-the-growth-of-aws-community-leadership-in-the-philippines"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="05 / 06"
+            data-blog-pub="AWS Builder Center"
+            data-blog-topic="Community & Media"
+            data-blog-domain="builder.aws.com"
+            data-blog-title="The Visual Storyteller: Capturing the Growth of AWS Community Leadership in the Philippines"
+            data-blog-excerpt="Documenting the milestones and people driving AWS user group leadership initiatives across the country."
+          >
+            <span class="blog-row-num">05</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>AWS Builder Center</strong><span>· Community &amp; Media</span></div>
+              <h3 class="blog-dispatch-title">The Visual Storyteller: Capturing the Growth of AWS Community Leadership in the Philippines</h3>
+              <p class="blog-dispatch-excerpt">Documenting the milestones and people driving AWS user group leadership initiatives across the country.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <article class="blog-row">
+          <a
+            href="https://builder.aws.com/content/3MsLDSG3wHRf6bbogjaPtSzr7wF/the-global-synthesizer-building-a-student-led-ai-community"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="blog-row-link"
+            data-blog-num="06 / 06"
+            data-blog-pub="AWS Builder Center"
+            data-blog-topic="AI Community"
+            data-blog-domain="builder.aws.com"
+            data-blog-title="The Global Synthesizer: Building a Student-Led AI Community"
+            data-blog-excerpt="Lessons from founding WorkFlow PH and cultivating practical automation and AI engineering skills with students."
+          >
+            <span class="blog-row-num">06</span>
+            <div>
+              <div class="blog-dispatch-meta"><strong>AWS Builder Center</strong><span>· AI Community</span></div>
+              <h3 class="blog-dispatch-title">The Global Synthesizer: Building a Student-Led AI Community</h3>
+              <p class="blog-dispatch-excerpt">Lessons from founding WorkFlow PH and cultivating practical automation and AI engineering skills with students.</p>
+            </div>
+            <span class="blog-row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ VOLUNTEERING (CHRONOLOGICAL LEDGER + MAP) ════════════════════════ -->
+<section id="volunteering">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">07 / Giving Back</p>
+      <h2 class="section-title">Volunteer <em>Activities</em></h2>
+    </div>
+
+    <div class="vol-map-layout fade-up">
+      <div class="vol-ledger">
+
+        <article class="vol-row" data-lat="14.5995" data-lng="120.9842" data-venue="Manila, Metro Manila (ISC2 PH &amp; QCSP)" data-date="April–May 2026">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">April–May 2026</span>
+              <span class="vol-venue-tag">Manila, Metro Manila (ISC2 PH &amp; QCSP)</span>
+            </div>
+            <h3 class="vol-title">Quantum Computing x Cybersecurity Lecture Series</h3>
+            <p class="vol-org">ISC2 Philippines &amp; Quantum Computing Society of the Philippines</p>
+            <p class="vol-desc">Delivered a 2-hour workshop on Access Control Concepts and Incident Response.</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://web.facebook.com/share/p/17SShNti47/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Post ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row" data-lat="14.5875" data-lng="121.0615" data-venue="WhiteCloak Technologies, Ortigas Center, Pasig" data-date="May 2026">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">May 2026</span>
+              <span class="vol-venue-tag">WhiteCloak Technologies, Ortigas Center, Pasig</span>
+            </div>
+            <h3 class="vol-title">Huawei Cloud Developer Group Philippines Pre-Kickoff</h3>
+            <p class="vol-org">WhiteCloak Technologies, Ortigas</p>
+            <p class="vol-desc">Creatives and Documentation</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://web.facebook.com/share/p/17kbKCVivh/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Post ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row active" data-lat="14.5648" data-lng="120.9932" data-venue="De La Salle University, Taft Ave, Manila" data-date="March 2026">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">March 2026</span>
+              <span class="vol-venue-tag">De La Salle University, Taft Ave, Manila</span>
+            </div>
+            <h3 class="vol-title">Python Asia</h3>
+            <p class="vol-org">De La Salle University, Manila</p>
+            <p class="vol-desc">Photographer</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Pinned on Map</button>
+            <a href="https://2026.pythonasia.org/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Event ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row" data-lat="14.6227" data-lng="121.0537" data-venue="STI Academic Center Cubao, Quezon City" data-date="March 2026">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">March 2026</span>
+              <span class="vol-venue-tag">STI Academic Center Cubao, Quezon City</span>
+            </div>
+            <h3 class="vol-title">Arduino Day Philippines 2026</h3>
+            <p class="vol-org">STI College Cubao</p>
+            <p class="vol-desc">Infrastructure and Website Team</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://www.arduinodayphilippines.cc/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Event ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row" data-lat="14.5506" data-lng="121.0459" data-venue="Arthaland Century Pacific Tower, BGC, Taguig" data-date="October 2025">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">October 2025</span>
+              <span class="vol-venue-tag">Arthaland Century Pacific Tower, BGC, Taguig</span>
+            </div>
+            <h3 class="vol-title">AWS Community Day Philippines (Manila)</h3>
+            <p class="vol-org">Arthaland Tower, BGC</p>
+            <p class="vol-desc">Media and Creatives Team</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://web.facebook.com/share/p/1DJJyXBqVZ/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Post ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row" data-lat="14.5506" data-lng="121.0459" data-venue="Arthaland Century Pacific Tower, BGC, Taguig" data-date="June 2025">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">June 2025</span>
+              <span class="vol-venue-tag">Arthaland Century Pacific Tower, BGC, Taguig</span>
+            </div>
+            <h3 class="vol-title">AWS User Group Leadership Summit 2025</h3>
+            <p class="vol-org">Arthaland Tower, BGC</p>
+            <p class="vol-desc">Chief Documentation — Co-authored the post-event report on the 1st Leadership Summit in AWS User Groups globally.</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://www.facebook.com/share/p/19xW6SfWvH/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Post ↗</a>
+          </div>
+        </article>
+
+        <article class="vol-row" data-lat="14.5853" data-lng="121.0596" data-venue="The Podium West Tower, Ortigas, Mandaluyong" data-date="October 2024">
+          <div>
+            <div class="vol-row-head">
+              <span class="vol-date-col">October 2024</span>
+              <span class="vol-venue-tag">The Podium West Tower, Ortigas, Mandaluyong</span>
+            </div>
+            <h3 class="vol-title">NexHire Future Forward 2024: Tech Career Fest</h3>
+            <p class="vol-org">KMC Podium West Tower, Mandaluyong</p>
+            <p class="vol-desc">Lead Headshot Photographer</p>
+          </div>
+          <div class="vol-row-actions">
+            <button type="button" class="vol-map-btn">Locate Pin</button>
+            <a href="https://bworldonline.com/sparkup/2024/10/07/625922/nexhire-to-hold-future-forward-tech-career-fest-on-oct-10/" target="_blank" rel="noopener noreferrer" class="vol-view-btn">View Feature ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <aside class="vol-map-stage" aria-live="polite">
+        <div class="vol-map-frame-wrap">
+          <iframe
+            id="volMapIframe"
+            title="Map of De La Salle University, Taft Ave, Manila"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=120.9852,14.5568,121.0012,14.5728&amp;layer=mapnik&amp;marker=14.5648,120.9932"
+            class="vol-map-iframe"
+            loading="lazy"
+          ></iframe>
+        </div>
+        <div class="vol-map-meta">
+          <div>
+            <p class="vol-map-kicker" id="volMapKicker">Event Location · March 2026</p>
+            <h3 class="vol-map-title" id="volMapTitle">De La Salle University, Taft Ave, Manila</h3>
+            <p class="vol-map-coords" id="volMapCoords">14.5648° N, 120.9932° E</p>
+          </div>
+          <a
+            id="volGmapsLink"
+            href="https://www.google.com/maps/search/?api=1&amp;query=14.5648,120.9932"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="vol-gmaps-link"
+          >
+            Google Maps ↗
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ════════════════════════ CONTACT ════════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header fade-up">
+      <p class="section-eyebrow">08 / Let's Connect</p>
+      <h2 class="section-title">Get in <em>Touch</em></h2>
+    </div>
+
+    <div class="contact-wrap">
+      <div class="contact-info-card fade-up">
+        <h3>Let's Work Together</h3>
+        <p>
+          Whether you have a project in mind, a collaboration opportunity,
+          or just want to connect — I'd love to hear from you!
+        </p>
+        <div class="contact-detail">
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </div>
+            <div>
+              <span style="display:block;font-size:0.7rem;font-family:var(--ff-mono);text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);">Facebook</span>
+              <a href="https://web.facebook.com/clarissejem.salazar/" target="_blank" rel="noopener noreferrer" class="contact-link">facebook.com/clarissejem.salazar</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </div>
+            <div>
+              <span style="display:block;font-size:0.7rem;font-family:var(--ff-mono);text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);">Instagram</span>
+              <a href="https://www.instagram.com/clarisse_jem/" target="_blank" rel="noopener noreferrer" class="contact-link">instagram.com/clarisse_jem</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div>
+              <span style="display:block;font-size:0.7rem;font-family:var(--ff-mono);text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);">LinkedIn</span>
+              <a href="https://www.linkedin.com/in/clarisse-jem-salazar/" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/clarisse-jem-salazar</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+            </div>
+            <div>
+              <span style="display:block;font-size:0.7rem;font-family:var(--ff-mono);text-transform:uppercase;letter-spacing:0.08em;color:var(--text-muted);">GitHub</span>
+              <a href="https://github.com/jemslzr" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/jemslzr</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-card fade-up">
+        <form id="contactForm" class="contact-form" action="https://formsubmit.co/salazar.clarisse.jem.t@gmail.com" method="POST" novalidate>
+          <div class="form-row">
+            <div class="field-group">
+              <label for="fname">Full Name *</label>
+              <input type="text" id="fname" name="name" placeholder="Your name" autocomplete="name" required aria-describedby="fnameError" />
+              <span class="field-error" id="fnameError" role="alert"></span>
+            </div>
+            <div class="field-group">
+              <label for="femail">Email Address *</label>
+              <input type="email" id="femail" name="email" placeholder="your@email.com" autocomplete="email" required aria-describedby="femailError" />
+              <span class="field-error" id="femailError" role="alert"></span>
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="field-group">
+            <label for="fmessage">Message *</label>
+            <textarea id="fmessage" name="message" placeholder="Tell me about your project or say hello..." required aria-describedby="fmessageError"></textarea>
+            <span class="field-error" id="fmessageError" role="alert"></span>
+          </div>
+          <div class="form-submit">
+            <button type="submit" class="btn-primary" id="contactSubmitBtn">
+              Send Message
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" x2="11" y1="2" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+          <div id="formSuccess" class="form-success" role="status" aria-live="polite">
+            Your message has been received! Thank you for reaching out — I'll reply soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ════════════════════════ FOOTER ════════════════════════ -->
+<footer>
+  <div class="footer-inner">
+    <p class="footer-copy">
+      © 2026 <span>Clarisse Jem Salazar</span>.
+    </p>
+    <a href="#home" class="footer-back-top">↑ Back to top</a>
+  </div>
+</footer>
+
+<!-- ════════════════════════ IMAGE PREVIEW / CERT MODAL ════════════════════════ -->
+<div class="modal-overlay" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" aria-hidden="true">
+  <div class="modal-box modal-box-wide">
+    <button type="button" class="modal-close" id="certModalClose" aria-label="Close modal">&times;</button>
+    <img class="cert-modal-img" id="certModalImg" src="" alt="" />
+    <h3 id="certModalTitle">Preview</h3>
+  </div>
+</div>
+
+<!-- ════════════════════════ THANK YOU MODAL ════════════════════════ -->
+<div class="modal-overlay" id="thanksModal" role="dialog" aria-modal="true" aria-labelledby="thanksModalHeading" aria-hidden="true">
+  <div class="modal-box">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+    <div class="modal-icon-circle" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="20 6 9 17 4 12"/></svg>
+    </div>
+    <h3 id="thanksModalHeading">Message Sent!</h3>
+    <p id="modalMessage">Thanks for contacting me! I'll get back to you soon.</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

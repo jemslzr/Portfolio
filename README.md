@@ -1,39 +1,62 @@
-# Jem.Dev | Personal Portfolio Website
+# Jem — Personal Portfolio Website (React & Vanilla JS)
 
-> **Cybersecurity and AI-focused student leader with hands-on experience in cloud, secure deployments, automation, and software development.**
+> **Personal portfolio of Clarisse Jem Salazar — Cybersecurity- and AI-focused Computer Science student with hands-on experience in cloud engineering, cybersecurity & data privacy consulting, automation workflows, and full-stack web development.**
 
----
+This repository provides **two complete, standalone implementations** sharing the same warm editorial design system and feature set:
 
-## ✨ Features
-
-* **Projects Carousel:** A dynamic, infinite-scrolling marquee that showcases my latest technical builds.
-* **Interactive UI/UX:** Scroll-triggered fade-up animations and a responsive, mobile-first design.
-* **Theme Toggle:** Built-in Light and Dark mode switcher for optimal viewing preferences.
-* **Custom Timelines:** Structured work and leadership history featuring external "View GitHub", "Check Company", "View [Volunteering]" routing.
-* **Contact Modal:** Client-side validated contact form with an interactive success pop-up.
-![alt text](gif/walkthrough.gif)
----
-
-## 🛠️ Tech Stack
-
-* **HTML5:** Semantic markup and accessible structuring.
-* **CSS3:** Native styling using custom CSS variables, CSS Grid/Flexbox, and keyframe animations without relying on heavy external libraries.
-* **JavaScript (Vanilla):** DOM manipulation, Intersection Observers for scroll animations, and dynamic form handling.
+1. **`react-app/`** — Built with **React 19 + Vite (plain JavaScript `.jsx`/`.js`, no TypeScript)** using modular components, custom hooks, and structured data modules.
+2. **`vanilla-js/`** — Built with **HTML5, CSS3, and Vanilla ES6+ JavaScript** with zero build tools required.
 
 ---
 
-### 👩‍💻 About & Affiliations
+* **Live Deployed Website:** [`https://jemslzr.github.io/Portfolio/`](https://jemslzr.github.io/Portfolio/) 
 
-* **Education:** BS Computer Science (3rd Year) at the Polytechnic University of the Philippines.
+---
+
+## 📂 Repository Structure
+
+```text
+Portfolio/
+├── index.html            # Root launcher linking to the Vanilla JS live view & React source
+├── react-app/            # React + Vite (JavaScript) version
+│   ├── public/           # Portfolio images, project screenshots, certs, and role badges
+│   ├── src/
+│   │   ├── components/   # Navbar, Hero, About, Skills, Projects, Experience, Certifications, Blogs, Volunteering, Contact, Modals, Footer
+│   │   ├── data/         # portfolioData.js (centralized content & metadata)
+│   │   ├── hooks/        # useTheme, useScrollBehavior, useRevealAnimations
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── package.json
+│   └── vite.config.js
+├── vanilla-js/           # Zero-build HTML + CSS + Vanilla JS version
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── certs/, pics/, projects/, roles/
+└── README.md
+```
+
+---
+
+## ✨ Features (Available in Both Versions)
+
+* **White Canvas & Warm Brown Glassmorphism:** Crisp white background (`#FFFFFF`) with translucent warm-brown glass cards, burnished bronze accents, Space Grotesk + Inter + JetBrains Mono typography, top scroll progress hairline, and an optional Obsidian Espresso dark mode saved in `localStorage`.
+* **Interactive Projects Slideshow:** Full project slideshow with Prev/Next navigation, Play/Pause auto-advance (auto-pauses on hover), keyboard arrow controls, thumbnail tabs, and full-screen screenshot preview modal.
+* **Live GitHub API Integration:** Dynamically fetches public repositories from `@jemslzr` via `https://api.github.com/users/jemslzr/repos`, complete with loading skeletons, language indicators, star counts, refresh button, and graceful offline/rate-limit handling.
+* **Animated Work & Leadership Timelines:** Dual-rail staggered scroll animations, animated timeline tracks, and All / Work / Leadership view tabs.
+* **Published Blogs & Credentials:** Curated articles from Tutorials Dojo and AWS Builder Center, plus keyboard-accessible certification preview modals.
+* **Accessible Contact Form:** Inline per-field validation, one-click email copy button, live status alert (`role="status"`), and confirmation modal on submit.
+
+---
+
+## 👩‍💻 About & Affiliations
+
+* **Education:** BS Computer Science (4th Year) at the Polytechnic University of the Philippines.
 * **Global Ambassadorships:** Microsoft Student Ambassador (Beta/Associate) and UiPath Student Developer Champion.
-* **Interests:** Events/Portrait Photography, Live Drumming, Cybersecurity CTFs, and AI Automation.
+* **Engineering & Consulting:** Cloud Engineer at Arterion Philippines; Technology Consulting Intern (Cybersecurity and Data Privacy) at R.G. Manabat & Co. (KPMG in the Philippines); Front-End Lead Intern at Start Up Podcast PH; Lead Java Developer Intern at Incub8 Space.
+* **Leadership:** VP for Strategic Affairs at CyberPH, Deputy Country Lead at Microsoft Student Community Philippines, Community Lead and Founder at WorkFlow PH, and former Cybersecurity Lead at GDG on Campus – PUP & PUP Microsoft Student Community.
 
-### 💼 Experience & Leadership
-
-* **Engineering & Dev:** Cloud Engineer at Arterion Philippines, Front-End Lead Intern at Start Up Podcast PH, and Lead Java Developer Intern at Incub8 Space.
-* **Community Leadership:** Community Lead for WorkFlow PH, Cybersecurity Lead for GDG on Campus (PUP), and Associate Relations Director for AWS User Group e:Novators Philippines.
-
-### 🤝 Giving Back
-* Active contributor to the Philippine tech ecosystem, providing technical workshops, infrastructure support, and event photography for organizations like AWS User Groups, Huawei Cloud Developer Groups, Microsoft Community, ISC2, and Python Asia.
 ---
-*© 2026 Clarisse Jem Salazar. Built with HTML, CSS & JavaScript.*
+
+*© 2026 Clarisse Jem Salazar.*
