@@ -2,10 +2,10 @@
 
 > **Personal portfolio of Clarisse Jem Salazar — Cybersecurity- and AI-focused Computer Science student with hands-on experience in cloud engineering, cybersecurity & data privacy consulting, automation workflows, and full-stack web development.**
 
-This repository provides **two complete, standalone implementations** sharing the same warm editorial design system and feature set:
+This repository provides **two complete, standalone implementations** sharing the same warm brown glassmorphic design system and feature set:
 
-1. **`react-app/`** — Built with **React 19 + Vite (plain JavaScript `.jsx`/`.js`, no TypeScript)** using modular components, custom hooks, and structured data modules.
-2. **`vanilla-js/`** — Built with **HTML5, CSS3, and Vanilla ES6+ JavaScript** with zero build tools required.
+1. **Repository Root (`/`)** — Zero-build **HTML5, CSS3, and Vanilla ES6+ JavaScript** (live on GitHub Pages).
+2. **`react-app/`** — Built with **React 19 + Vite (plain JavaScript `.jsx`/`.js`, no TypeScript)** using modular components, custom hooks, and structured data modules.
 
 ---
 
@@ -17,7 +17,10 @@ This repository provides **two complete, standalone implementations** sharing th
 
 ```text
 Portfolio/
-├── index.html            # Root launcher linking to the Vanilla JS live view & React source
+├── index.html            # Vanilla JS portfolio entry (served directly on GitHub Pages)
+├── style.css             # White-canvas & warm brown glassmorphism stylesheet
+├── script.js             # Slideshow, GitHub API, interactive maps, hover spotlights & email form
+├── certs/, pics/, projects/, roles/
 ├── react-app/            # React + Vite (JavaScript) version
 │   ├── public/           # Portfolio images, project screenshots, certs, and role badges
 │   ├── src/
@@ -29,11 +32,6 @@ Portfolio/
 │   │   └── main.jsx
 │   ├── package.json
 │   └── vite.config.js
-├── vanilla-js/           # Zero-build HTML + CSS + Vanilla JS version
-│   ├── index.html
-│   ├── style.css
-│   ├── script.js
-│   └── certs/, pics/, projects/, roles/
 └── README.md
 ```
 
@@ -45,8 +43,9 @@ Portfolio/
 * **Interactive Projects Slideshow:** Full project slideshow with Prev/Next navigation, Play/Pause auto-advance (auto-pauses on hover), keyboard arrow controls, thumbnail tabs, and full-screen screenshot preview modal.
 * **Live GitHub API Integration:** Dynamically fetches public repositories from `@jemslzr` via `https://api.github.com/users/jemslzr/repos`, complete with loading skeletons, language indicators, star counts, refresh button, and graceful offline/rate-limit handling.
 * **Animated Work & Leadership Timelines:** Dual-rail staggered scroll animations, animated timeline tracks, and All / Work / Leadership view tabs.
-* **Published Blogs & Credentials:** Curated articles from Tutorials Dojo and AWS Builder Center, plus keyboard-accessible certification preview modals.
-* **Accessible Contact Form:** Inline per-field validation, one-click email copy button, live status alert (`role="status"`), and confirmation modal on submit.
+* **Published Blogs & Credentials:** Interactive hover-to-spotlight blog reader (Tutorials Dojo & AWS Builder Center) and master-detail certification archive with preview modals.
+* **Volunteer Activities & Interactive Venue Map:** Chronological volunteer ledger paired with an interactive OpenStreetMap venue locator.
+* **Accessible Contact Form:** Inline per-field validation, live email delivery via FormSubmit (`mailto:` fallback), status banner, and confirmation modal on submit.
 
 ---
 
